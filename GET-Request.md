@@ -11,7 +11,7 @@ Url Argument:
 
 ***
 
-GET /api/user/login
+# GET /api/user/login
 
 Body: Json {
   name: String

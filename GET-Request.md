@@ -6,9 +6,13 @@ Url Argument:
 * ?sort={by_date/by_name/by_type(default option when no or bad option)/by_size} -> Json
 * ?preview To view the files before downloading them -> File
 
+***
+
 GET /api/user/login
+
 Body: Json {
   name: String
   password: String
 }
+
 Response: String -> Token

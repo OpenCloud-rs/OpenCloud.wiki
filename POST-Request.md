@@ -8,7 +8,7 @@ No Arg
 
 ***
 
-# GET /api/user/create
+# POST /api/user/create
 
 Body: Json {
   name: String

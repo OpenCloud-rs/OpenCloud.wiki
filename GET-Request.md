@@ -1,4 +1,4 @@
-# GET /api/{url}
+# GET /api/file/{path}
 
 Header: 
 Token: [TokenFrom /api/user/login]
